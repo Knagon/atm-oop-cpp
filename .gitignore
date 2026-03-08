@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+*.obj
+*.pdb
+*.idb
+*.ipch
+*.pch
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+*.cachefile
+*.db
+*.opendb
+
+# CMake (jeśli używasz)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Backup
+*.bak
+
+# System
+Thumbs.db
+Desktop.ini
