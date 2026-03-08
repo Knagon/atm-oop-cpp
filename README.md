@@ -134,6 +134,4 @@ g++ main.cpp -o atm
 - zapis historii transakcji do pliku,
 - szyfrowanie PIN-u,
 - dodanie limitu wypłat,
-- dodanie interfejsu graficznego (Qt / SFML),
-- refaktoryzacja menu do osobnej klasy,
-- dodanie testów jednostkowych (GoogleTest).
+- dodanie interfejsu graficznego,
